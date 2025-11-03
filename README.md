@@ -1,0 +1,1 @@
+# Novation_LaunchPad_Mini_midisetup_touchdesinger
